@@ -1,0 +1,10 @@
+C:\Users\Cesar Gutiérrez\source\repos\PERFIL DE USUARIO 1\PERFIL DE USUARIO 1\bin\Debug\PERFIL DE USUARIO 1.exe.config
+C:\Users\Cesar Gutiérrez\source\repos\PERFIL DE USUARIO 1\PERFIL DE USUARIO 1\bin\Debug\PERFIL DE USUARIO 1.exe
+C:\Users\Cesar Gutiérrez\source\repos\PERFIL DE USUARIO 1\PERFIL DE USUARIO 1\bin\Debug\PERFIL DE USUARIO 1.pdb
+C:\Users\Cesar Gutiérrez\source\repos\PERFIL DE USUARIO 1\PERFIL DE USUARIO 1\obj\Debug\PERFIL DE USUARIO 1.csproj.AssemblyReference.cache
+C:\Users\Cesar Gutiérrez\source\repos\PERFIL DE USUARIO 1\PERFIL DE USUARIO 1\obj\Debug\PERFIL_DE_USUARIO_1.Properties.Resources.resources
+C:\Users\Cesar Gutiérrez\source\repos\PERFIL DE USUARIO 1\PERFIL DE USUARIO 1\obj\Debug\PERFIL DE USUARIO 1.csproj.GenerateResource.cache
+C:\Users\Cesar Gutiérrez\source\repos\PERFIL DE USUARIO 1\PERFIL DE USUARIO 1\obj\Debug\PERFIL DE USUARIO 1.csproj.CoreCompileInputs.cache
+C:\Users\Cesar Gutiérrez\source\repos\PERFIL DE USUARIO 1\PERFIL DE USUARIO 1\obj\Debug\PERFIL DE USUARIO 1.exe
+C:\Users\Cesar Gutiérrez\source\repos\PERFIL DE USUARIO 1\PERFIL DE USUARIO 1\obj\Debug\PERFIL DE USUARIO 1.pdb
+C:\Users\Cesar Gutiérrez\source\repos\PERFIL DE USUARIO 1\PERFIL DE USUARIO 1\obj\Debug\PERFIL DE USUARIO 1.exe.config
